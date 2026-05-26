@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+instance/
+.DS_Store
+backend/.gitignore
+backend/.DS_Store
